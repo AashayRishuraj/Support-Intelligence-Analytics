@@ -4,7 +4,7 @@ An end-to-end Data Analytics and Business Intelligence project focused on custom
 
 ## Project Overview
 
-This project analyzes 1.5 million synthetic customer support ticket records using Python, PostgreSQL, SQL and Power BI.
+This project analyzes **1.5 million synthetic customer support ticket records** using Python, PostgreSQL, SQL and Microsoft Power BI.
 
 The objective is to transform raw ticket data into meaningful operational insights, identify service-quality patterns, evaluate business KPIs and support data-driven operational decisions.
 
@@ -12,35 +12,42 @@ The objective is to transform raw ticket data into meaningful operational insigh
 
 ## Technology Stack
 
-- **Programming:** Python
-- **Data Analysis:** Pandas, NumPy, SciPy, Matplotlib, Seaborn
-- **Database:** PostgreSQL
-- **Query Language:** SQL
-- **Business Intelligence:** Microsoft Power BI
-- **Statistical Analysis:** Kruskal-Wallis, Mann-Whitney U, Dunn's post-hoc testing, correlation analysis
-- **Data Format:** Parquet
+| Area | Technologies |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Statistical Analysis | SciPy |
+| Data Visualization | Matplotlib, Seaborn |
+| Database | PostgreSQL |
+| Query Language | SQL |
+| Business Intelligence | Microsoft Power BI |
+| Data Format | Parquet |
 
 ## Dataset
 
-Source: [Customer Support Ticket Dataset – Hugging Face](https://huggingface.co/datasets/s2pidape/support-ticket-dataset)
+**Source:** [Customer Support Ticket Dataset – Hugging Face](https://huggingface.co/datasets/s2pidape/support-ticket-dataset)
 
-Selected configuration: `with_ai`
+**Selected configuration:** `with_ai`
 
-- Records: 1,500,000
-- Original columns: 39
-- Processed columns: 52
-- Unique ticket IDs: 1,500,000
+| Attribute | Value |
+|---|---:|
+| Total records | 1,500,000 |
+| Original columns | 39 |
+| Processed columns | 52 |
+| Unique ticket IDs | 1,500,000 |
 
 The source dataset is synthetic and is published under CC BY 4.0 according to its dataset documentation. Refer to the original source for attribution and license terms.
 
 ## Project Architecture
+
+The project follows an end-to-end analytics workflow:
 
 1. Dataset retrieval and ingestion.
 2. Data profiling and quality assessment.
 3. Data cleaning and validation using Python.
 4. PostgreSQL database design and ETL loading.
 5. SQL-based business and operational analysis.
-6. Exploratory and statistical analysis.
+6. Exploratory data analysis and statistical testing.
 7. KPI validation and Power BI reporting.
 8. Business findings and operational recommendations.
 
@@ -59,7 +66,7 @@ The source dataset is synthetic and is published under CC BY 4.0 according to it
 
 ## Selected Analytical Findings
 
-The analysis of the synthetic dataset identified:
+The analysis of the synthetic dataset identified the following results:
 
 | Metric | Result |
 |---|---:|
@@ -76,6 +83,52 @@ The analysis of the synthetic dataset identified:
 
 These results use the project's documented KPI definitions and validation report. Missing statuses and invalid duration values are handled explicitly.
 
+## Power BI Dashboard
+
+The project includes **seven interactive Power BI report pages** designed to examine customer support operations from different business perspectives.
+
+### 1. Executive Overview
+
+Provides a high-level summary of customer support operations through key performance indicators and operational metrics.
+
+![Executive Overview](powerbi/screenshots/01_Executive%20Overview.png)
+
+### 2. Ticket & Customer Insights
+
+Analyzes ticket distribution across categories, issue types, customer segments, subscription types and issue complexity.
+
+![Ticket and Customer Insights](powerbi/screenshots/02_Ticket%20%26%20Customer%20Insights.png)
+
+### 3. Service Performance & SLA Analysis
+
+Evaluates first response time, resolution time, SLA breach rates and service performance across priorities and support channels.
+
+![Service Performance and SLA Analysis](powerbi/screenshots/03_Service%20Performance%20%26%20SLA%20Analysis.png)
+
+### 4. Agent & Team Performance
+
+Examines ticket assignments, recorded resolutions, team-level resolution times and SLA breach patterns.
+
+![Agent and Team Performance](powerbi/screenshots/04_Agent%20%26%20Team%20Performance%20Analysis.png)
+
+### 5. Escalation & Automation Analysis
+
+Analyzes escalation patterns, automation rates and operational metrics across ticket priorities and categories.
+
+![Escalation and Automation Analysis](powerbi/screenshots/05_Escalation%20%26%20Automation%20Analysis.png)
+
+### 6. Customer Experience & Satisfaction
+
+Evaluates customer satisfaction scores, CSAT response coverage, reopened tickets and satisfaction trends.
+
+![Customer Experience and Satisfaction](powerbi/screenshots/06_Customer%20Experience%20%26%20Satisfaction%20Analysis.png)
+
+### 7. Product & Regional Performance
+
+Compares ticket volumes, resolution times and SLA breach rates across products and geographical regions.
+
+![Product and Regional Performance](powerbi/screenshots/07_Product%20%26%20Regional%20Performance%20Analysis.png)
+
 ## Data Quality and Statistical Analysis
 
 The project includes:
@@ -91,30 +144,62 @@ The project includes:
 
 Data anomalies are flagged rather than silently corrected or removed.
 
+## SQL Business Analysis
+
+The SQL analysis layer contains ten business-focused analytical scripts and a KPI validation script.
+
+The analysis covers:
+
+- Ticket volume and trends.
+- Ticket distribution.
+- Resolution, response time and SLA.
+- Agent and team performance.
+- Customer behaviour and segmentation.
+- Escalation and automation.
+- Product and issue-level performance.
+- Geographic and regional analysis.
+- Time-based operational trends.
+- Advanced business insights.
+
 ## Repository Structure
 
 ```text
 customer-support-intelligence/
+│
 ├── config/
+│
 ├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── powerbi/
+│
 ├── database/
 │   └── schema/
+│
 ├── docs/
+│
 ├── powerbi/
+│   └── screenshots/
+│
 ├── reports/
 │   ├── analysis/
 │   ├── data_quality/
 │   └── figures/
+│
 ├── scripts/
+│
 ├── sql/
 │   ├── analytics/
 │   └── validation/
+│
 ├── src/
 │   ├── analytics/
 │   ├── cleaning/
 │   ├── loading/
 │   └── validation/
+│
 ├── tests/
+│
 ├── .env.example
 ├── .gitignore
 ├── PROJECT_STATUS.md
@@ -127,8 +212,8 @@ customer-support-intelligence/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd customer-support-intelligence
+git clone https://github.com/AashayRishuraj/Support-Intelligence-Analytics.git
+cd Support-Intelligence-Analytics
 ```
 
 ### 2. Create a virtual environment
@@ -137,7 +222,7 @@ cd customer-support-intelligence
 python -m venv .venv
 ```
 
-Windows:
+Activate it on Windows:
 
 ```bash
 .venv\Scripts\activate
@@ -163,13 +248,15 @@ python src/cleaning/clean_dataset.py
 
 ### 6. Set up PostgreSQL
 
-Create the database `support_intelligence`, then execute:
+Create a PostgreSQL database named `support_intelligence`.
+
+Execute the database schema:
 
 ```text
 database/schema/01_create_tables.sql
 ```
 
-Configure your PostgreSQL connection and run:
+Configure the PostgreSQL connection using the required environment variables and run:
 
 ```bash
 python src/loading/load_to_postgres.py
@@ -177,9 +264,11 @@ python src/loading/load_to_postgres.py
 
 ### 7. Explore the analysis
 
-The `sql/analytics/` directory contains the business analysis queries.
-
-The `src/analytics/` directory contains Python EDA and statistical analysis scripts.
+- The `sql/analytics/` directory contains business analysis queries.
+- The `sql/validation/` directory contains KPI validation queries.
+- The `src/analytics/` directory contains Python EDA and statistical analysis scripts.
+- The `reports/` directory contains analytical findings, data-quality reports and visualizations.
+- The `powerbi/screenshots/` directory contains dashboard screenshots.
 
 ## Project Limitations
 
@@ -188,15 +277,15 @@ The `src/analytics/` directory contains Python EDA and statistical analysis scri
 - Statistical significance does not establish causation.
 - Agent ticket counts alone do not establish individual productivity.
 - Missing outcome fields are treated as unknown rather than negative outcomes.
+- Data anomalies and inconsistencies are documented and should be considered when interpreting results.
 
 ## Author
 
 **Aashay Rishuraj**
 
-GitHub: https://github.com/AashayRishuraj
-
-LinkedIn: https://www.linkedin.com/in/aashay-rishuraj
+- GitHub: [AashayRishuraj](https://github.com/AashayRishuraj)
+- LinkedIn: [Aashay Rishuraj](https://www.linkedin.com/in/aashay-rishuraj)
 
 ---
 
-This project demonstrates practical skills in Python, SQL, PostgreSQL, data cleaning, exploratory data analysis, statistical testing, KPI development and business intelligence reporting.
+This project demonstrates practical skills in Python, SQL, PostgreSQL, data cleaning, exploratory data analysis, statistical testing, KPI development, ETL workflows and business intelligence reporting.
