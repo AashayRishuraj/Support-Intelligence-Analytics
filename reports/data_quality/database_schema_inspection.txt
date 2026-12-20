@@ -1,0 +1,89 @@
+POSTGRESQL DATABASE SCHEMA INSPECTION
+============================================================
+Rows: 1,500,000
+Columns: 52
+
+COLUMN DETAILS
+------------------------------------------------------------
+ticket_id                                     int64           Missing: 0
+created_at                                    datetime64[ns, UTC] Missing: 0
+issue_description                             object          Missing: 0
+category                                      object          Missing: 0
+issue_type_id                                 object          Missing: 0
+product                                       object          Missing: 0
+channel                                       object          Missing: 0
+region                                        object          Missing: 0
+language                                      object          Missing: 0
+customer_name                                 object          Missing: 0
+customer_email                                object          Missing: 0
+customer_age                                  int64           Missing: 0
+customer_gender                               object          Missing: 0
+subscription_type                             object          Missing: 0
+customer_tenure_months                        int64           Missing: 0
+previous_tickets                              int64           Missing: 0
+customer_segment                              object          Missing: 0
+priority                                      object          Missing: 0
+issue_complexity_score                        int64           Missing: 0
+assigned_team                                 object          Missing: 0
+assigned_to                                   object          Missing: 0
+status                                        object          Missing: 0
+auto_resolved                                 object          Missing: 152,745
+escalated_to_human                            object          Missing: 152,745
+escalation_reason                             object          Missing: 1,089,215
+reopen_count                                  int64           Missing: 0
+first_response_time_hours                     float64         Missing: 0
+resolution_time_hours                         float64         Missing: 152,745
+paused_hours                                  float64         Missing: 0
+resolution_wallclock_hours                    float64         Missing: 152,745
+first_resolved_at                             datetime64[ns, UTC] Missing: 152,745
+resolved_at                                   datetime64[ns, UTC] Missing: 152,745
+closed_at                                     datetime64[ns, UTC] Missing: 102,744
+resolved_by                                   object          Missing: 152,745
+resolution_notes                              object          Missing: 96,402
+sla_target_hours                              int64           Missing: 0
+sla_breached                                  object          Missing: 0
+sla_breach_margin                             float64         Missing: 152,745
+customer_satisfaction_score                   float64         Missing: 153,944
+created_at_invalid_flag                       bool            Missing: 0
+first_resolved_at_invalid_flag                bool            Missing: 0
+resolved_at_invalid_flag                      bool            Missing: 0
+closed_at_invalid_flag                        bool            Missing: 0
+resolution_time_hours_negative_flag           bool            Missing: 0
+resolution_wallclock_hours_negative_flag      bool            Missing: 0
+first_response_time_hours_negative_flag       bool            Missing: 0
+paused_hours_negative_flag                    bool            Missing: 0
+resolved_before_created_flag                  bool            Missing: 0
+closed_before_created_flag                    bool            Missing: 0
+first_resolved_before_created_flag            bool            Missing: 0
+csat_missing_flag                             bool            Missing: 0
+resolution_information_missing_flag           bool            Missing: 0
+
+CANDIDATE KEY CHECK
+------------------------------------------------------------
+Unique ticket IDs: 1,500,000
+Duplicate ticket IDs: 0
+
+CATEGORICAL COLUMN CARDINALITY
+------------------------------------------------------------
+issue_description                             277,373 unique values
+category                                      11 unique values
+issue_type_id                                 100 unique values
+product                                       6 unique values
+channel                                       5 unique values
+region                                        6 unique values
+language                                      6 unique values
+customer_name                                 400 unique values
+customer_email                                1,055,202 unique values
+customer_gender                               3 unique values
+subscription_type                             4 unique values
+customer_segment                              4 unique values
+priority                                      4 unique values
+assigned_team                                 6 unique values
+assigned_to                                   33 unique values
+status                                        7 unique values
+auto_resolved                                 2 unique values
+escalated_to_human                            2 unique values
+escalation_reason                             3 unique values
+resolved_by                                   33 unique values
+resolution_notes                              10 unique values
+sla_breached                                  2 unique values

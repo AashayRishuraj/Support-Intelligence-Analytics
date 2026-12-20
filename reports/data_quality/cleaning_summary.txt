@@ -1,0 +1,46 @@
+CUSTOMER SUPPORT DATA CLEANING SUMMARY
+==================================================
+
+Total rows: 1,500,000
+Total columns: 52
+
+MISSING VALUES
+--------------------------------------------------
+escalation_reason: 1,089,215 (72.61%)
+customer_satisfaction_score: 153,944 (10.26%)
+escalated_to_human: 152,745 (10.18%)
+auto_resolved: 152,745 (10.18%)
+resolution_time_hours: 152,745 (10.18%)
+resolution_wallclock_hours: 152,745 (10.18%)
+resolved_at: 152,745 (10.18%)
+first_resolved_at: 152,745 (10.18%)
+sla_breach_margin: 152,745 (10.18%)
+resolved_by: 152,745 (10.18%)
+closed_at: 102,744 (6.85%)
+resolution_notes: 96,402 (6.43%)
+
+QUALITY FLAGS
+--------------------------------------------------
+created_at_invalid_flag: 0 (0.00%)
+first_resolved_at_invalid_flag: 0 (0.00%)
+resolved_at_invalid_flag: 0 (0.00%)
+closed_at_invalid_flag: 0 (0.00%)
+resolution_time_hours_negative_flag: 1,797 (0.12%)
+resolution_wallclock_hours_negative_flag: 0 (0.00%)
+first_response_time_hours_negative_flag: 0 (0.00%)
+paused_hours_negative_flag: 0 (0.00%)
+resolved_before_created_flag: 1,802 (0.12%)
+closed_before_created_flag: 4,496 (0.30%)
+first_resolved_before_created_flag: 4,349 (0.29%)
+csat_missing_flag: 153,944 (10.26%)
+resolution_information_missing_flag: 152,745 (10.18%)
+
+CLEANING POLICIES
+--------------------------------------------------
+Original records were not intentionally deleted.
+Missing values were not automatically imputed.
+Negative durations were flagged, not corrected.
+Timestamp inconsistencies were flagged.
+Original SLA fields were preserved.
+Customer information was not removed in this stage.
+The source dataset is synthetic.

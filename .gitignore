@@ -1,0 +1,55 @@
+
+# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+/logs/*
+!/logs/.gitkeep
+*.tmp
+*.bak
+
+# Large datasets
+/data/raw/*
+!/data/raw/.gitkeep
+
+/data/processed/*
+!/data/processed/.gitkeep
+
+/data/powerbi/*
+!/data/powerbi/.gitkeep
+
+# Power BI files - use Git LFS or external hosting
+*.pbix
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Test and coverage outputs
+.coverage
+htmlcov/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

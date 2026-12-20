@@ -1,0 +1,171 @@
+==========================================================================================
+STATISTICAL HYPOTHESIS TESTING REPORT
+==========================================================================================
+
+SIGNIFICANCE LEVEL: 0.05
+Multiple-testing correction: Holm method
+
+TEST 1: RESOLUTION TIME BY CATEGORY
+--------------------------------------------------------------------------------
+Grouping variable: category
+Numerical variable: resolution_time_hours
+Observations included: 1,345,458
+Number of groups: 11
+Kruskal-Wallis H statistic: 164365.825138
+Raw p-value: 0.000000e+00
+Approximate epsilon-squared: 0.122157
+
+Group-level descriptive statistics:
+Account Management: Count=129,991, Mean=13.1805, Median=1.0000
+Authentication & Access: Count=122,910, Mean=8.4935, Median=1.5000
+Billing: Count=128,159, Mean=10.4405, Median=1.5000
+Bugs & Errors: Count=115,957, Mean=15.5389, Median=4.4600
+Data Sync: Count=128,460, Mean=11.8398, Median=2.0300
+Integrations & API: Count=119,290, Mean=6.1679, Median=1.5000
+Onboarding & How-To: Count=128,251, Mean=7.7586, Median=0.6300
+Performance: Count=115,690, Mean=8.2680, Median=2.6200
+Refunds: Count=109,742, Mean=25.2980, Median=10.5400
+Security: Count=118,584, Mean=25.7571, Median=6.6400
+Subscription: Count=128,424, Mean=10.2724, Median=1.5000
+
+TEST 2: SATISFACTION BY PRIORITY
+--------------------------------------------------------------------------------
+Grouping variable: priority
+Numerical variable: customer_satisfaction_score
+Observations included: 1,346,056
+Number of groups: 4
+Kruskal-Wallis H statistic: 94143.315091
+Raw p-value: 0.000000e+00
+Approximate epsilon-squared: 0.069938
+
+Group-level descriptive statistics:
+High: Count=356,112, Mean=3.4358, Median=4.0000
+Low: Count=377,099, Mean=3.9839, Median=4.0000
+Medium: Count=450,090, Mean=3.6890, Median=4.0000
+Urgent: Count=162,755, Mean=3.1146, Median=3.0000
+
+TEST 3: RESOLUTION TIME BY ESCALATION
+--------------------------------------------------------------------------------
+Comparison: Escalated Yes vs Escalated No
+First group observations: 410,230
+Second group observations: 935,228
+Yes group median: 14.3300
+No group median: 1.5000
+Mann-Whitney U statistic: 340234314069.0000
+Raw p-value: 0.000000e+00
+Rank-biserial effect size: 0.773631
+
+TEST 4: RESPONSE TIME BY CHANNEL
+--------------------------------------------------------------------------------
+Grouping variable: channel
+Numerical variable: first_response_time_hours
+Observations included: 1,500,000
+Number of groups: 5
+Kruskal-Wallis H statistic: 4.404047
+Raw p-value: 3.540771e-01
+Approximate epsilon-squared: 0.000000
+
+Group-level descriptive statistics:
+Chat: Count=450,518, Mean=2.9774, Median=0.4500
+Email: Count=509,578, Mean=2.9772, Median=0.4500
+Phone: Count=209,717, Mean=2.9830, Median=0.4500
+Self-Service: Count=225,301, Mean=3.0136, Median=0.4500
+Social Media: Count=104,886, Mean=2.9946, Median=0.4500
+
+TEST 5: COMPLEXITY BY ASSIGNED TEAM
+--------------------------------------------------------------------------------
+Grouping variable: assigned_team
+Numerical variable: issue_complexity_score
+Observations included: 1,500,000
+Number of groups: 6
+Kruskal-Wallis H statistic: 572874.173371
+Raw p-value: 0.000000e+00
+Approximate epsilon-squared: 0.381914
+
+Group-level descriptive statistics:
+AI Assistant: Count=715,653, Mean=3.2979, Median=3.0000
+Billing: Count=131,321, Mean=6.1156, Median=6.0000
+Engineering: Count=141,538, Mean=7.3722, Median=7.0000
+Security: Count=83,087, Mean=6.8820, Median=7.0000
+Tier 1 Support: Count=203,362, Mean=4.6948, Median=5.0000
+Tier 2 Support: Count=225,039, Mean=6.0875, Median=6.0000
+
+TEST 6: REOPEN COUNT BY CUSTOMER SEGMENT
+--------------------------------------------------------------------------------
+Grouping variable: customer_segment
+Numerical variable: reopen_count
+Observations included: 1,500,000
+Number of groups: 4
+Kruskal-Wallis H statistic: 7.553419
+Raw p-value: 5.620167e-02
+Approximate epsilon-squared: 0.000003
+
+Group-level descriptive statistics:
+Corporate: Count=374,995, Mean=0.3134, Median=0.0000
+Enterprise: Count=374,088, Mean=0.3062, Median=0.0000
+Individual: Count=376,038, Mean=0.3117, Median=0.0000
+Small Business: Count=374,879, Mean=0.3099, Median=0.0000
+
+
+MULTIPLE TESTING CORRECTION
+------------------------------------------------------------------------------------------
+
+TEST 1: RESOLUTION TIME BY CATEGORY
+Test type: Kruskal-Wallis
+Raw p-value: 0.000000e+00
+Holm-adjusted p-value: 0.000000e+00
+Effect size: 0.122157
+Statistically significant after correction: Yes
+
+TEST 2: SATISFACTION BY PRIORITY
+Test type: Kruskal-Wallis
+Raw p-value: 0.000000e+00
+Holm-adjusted p-value: 0.000000e+00
+Effect size: 0.069938
+Statistically significant after correction: Yes
+
+TEST 3: RESOLUTION TIME BY ESCALATION
+Test type: Mann-Whitney U
+Raw p-value: 0.000000e+00
+Holm-adjusted p-value: 0.000000e+00
+Effect size: 0.773631
+Statistically significant after correction: Yes
+
+TEST 4: RESPONSE TIME BY CHANNEL
+Test type: Kruskal-Wallis
+Raw p-value: 3.540771e-01
+Holm-adjusted p-value: 3.540771e-01
+Effect size: 0.000000
+Statistically significant after correction: No
+
+TEST 5: COMPLEXITY BY ASSIGNED TEAM
+Test type: Kruskal-Wallis
+Raw p-value: 0.000000e+00
+Holm-adjusted p-value: 0.000000e+00
+Effect size: 0.381914
+Statistically significant after correction: Yes
+
+TEST 6: REOPEN COUNT BY CUSTOMER SEGMENT
+Test type: Kruskal-Wallis
+Raw p-value: 5.620167e-02
+Holm-adjusted p-value: 1.124033e-01
+Effect size: 0.000003
+Statistically significant after correction: No
+
+
+INTERPRETATION AND LIMITATIONS
+------------------------------------------------------------------------------------------
+1. Statistical significance does not establish causation.
+2. Kruskal-Wallis identifies distributional differences but does not identify which specific groups differ.
+3. Post-hoc testing is required to identify specific group pairs after a significant Kruskal-Wallis result.
+4. Effect sizes should be considered alongside p-values.
+5. Large sample sizes can make small differences statistically significant.
+6. Missing values were excluded from the relevant tests.
+7. Negative resolution times were excluded.
+8. The dataset is synthetic.
+9. The tests assume independent observations; repeated tickets from the same customers may violate this assumption.
+10. Results should be treated as exploratory evidence, not causal proof.
+
+==========================================================================================
+END OF STATISTICAL HYPOTHESIS TESTING
+==========================================================================================

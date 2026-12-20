@@ -1,0 +1,61 @@
+Rows: 1,500,000
+Columns: 39
+Duplicate rows: 0
+Memory MB: 2539.80
+
+DATA TYPES
+ticket_id                        int64
+created_at                      object
+issue_description               object
+category                        object
+issue_type_id                   object
+product                         object
+channel                         object
+region                          object
+language                        object
+customer_name                   object
+customer_email                  object
+customer_age                     int64
+customer_gender                 object
+subscription_type               object
+customer_tenure_months           int64
+previous_tickets                 int64
+customer_segment                object
+priority                        object
+issue_complexity_score           int64
+assigned_team                   object
+assigned_to                     object
+status                          object
+auto_resolved                   object
+escalated_to_human              object
+escalation_reason               object
+reopen_count                     int64
+first_response_time_hours      float64
+resolution_time_hours          float64
+paused_hours                   float64
+resolution_wallclock_hours     float64
+first_resolved_at               object
+resolved_at                     object
+closed_at                       object
+resolved_by                     object
+resolution_notes                object
+sla_target_hours                 int64
+sla_breached                    object
+sla_breach_margin              float64
+customer_satisfaction_score    float64
+
+NUMERICAL SUMMARY
+                                 count           mean            std     min        25%        50%          75%         max
+ticket_id                    1500000.0  750000.500000  433012.846230    1.00  375000.75  750000.50  1125000.250  1500000.00
+customer_age                 1500000.0      46.002944      16.453949   18.00      32.00      46.00       60.000       74.00
+customer_tenure_months       1500000.0      35.482507      20.780518    0.00      17.00      35.00       53.000       71.00
+previous_tickets             1500000.0       2.999608       1.732673    0.00       2.00       3.00        4.000       15.00
+issue_complexity_score       1500000.0       4.735445       2.490208    1.00       3.00       5.00        7.000       10.00
+reopen_count                 1500000.0       0.310308       0.996928    0.00       0.00       0.00        0.000        8.00
+first_response_time_hours    1500000.0       2.984764       6.768665    0.02       0.19       0.45        2.320      150.45
+resolution_time_hours        1347255.0      12.793714      56.195459 -192.00       0.71       1.82       10.020     7160.78
+paused_hours                 1500000.0      21.031177     150.232226    0.00       0.00       0.00        5.640     2879.96
+resolution_wallclock_hours   1347255.0     105.561234     228.387545    0.05       7.77      29.05      102.230    10025.09
+sla_target_hours             1500000.0      64.537779      41.932205    4.00      24.00      72.00      120.000      120.00
+sla_breach_margin            1347255.0      54.086033      46.865943 -188.00      17.74      62.89       99.215      119.95
+customer_satisfaction_score  1346056.0       3.635206       1.028475    1.00       3.00       4.00        4.000        5.00

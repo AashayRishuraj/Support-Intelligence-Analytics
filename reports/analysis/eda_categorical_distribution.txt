@@ -1,0 +1,85 @@
+======================================================================
+CATEGORICAL DISTRIBUTION ANALYSIS
+======================================================================
+
+CATEGORY: CATEGORY
+----------------------------------------------------------------------
+                         Ticket_Count  Percentage
+category                                         
+Account Management             144841        9.66
+Data Sync                      143332        9.56
+Onboarding & How-To            143063        9.54
+Subscription                   143011        9.53
+Billing                        143000        9.53
+Authentication & Access        136987        9.13
+Integrations & API             132859        8.86
+Security                       132216        8.81
+Bugs & Errors                  129380        8.63
+Performance                    128921        8.59
+Refunds                        122390        8.16
+
+CATEGORY: PRIORITY
+----------------------------------------------------------------------
+          Ticket_Count  Percentage
+priority                          
+Medium          501607       33.44
+Low             420377       28.03
+High            396683       26.45
+Urgent          181333       12.09
+
+CATEGORY: STATUS
+----------------------------------------------------------------------
+           Ticket_Count  Percentage
+status                             
+Closed          1340913       89.39
+Open              68935        4.60
+Cancelled         56343        3.76
+Pending           16002        1.07
+On-Hold           10711        0.71
+Resolved           6342        0.42
+New                 754        0.05
+
+CATEGORY: CHANNEL
+----------------------------------------------------------------------
+              Ticket_Count  Percentage
+channel                               
+Email               509578       33.97
+Chat                450518       30.03
+Self-Service        225301       15.02
+Phone               209717       13.98
+Social Media        104886        6.99
+
+CATEGORY: PRODUCT
+----------------------------------------------------------------------
+                 Ticket_Count  Percentage
+product                                  
+Desktop Client         250867       16.72
+API Platform           250723       16.71
+Web Portal             250259       16.68
+Payment Gateway        249725       16.65
+Analytics Suite        249561       16.64
+Mobile App             248865       16.59
+
+CATEGORY: REGION
+----------------------------------------------------------------------
+               Ticket_Count  Percentage
+region                                 
+North America        509011       33.93
+Europe               420929       28.06
+Asia                 269873       17.99
+South America        150448       10.03
+Oceania               74973        5.00
+Africa                74766        4.98
+
+CATEGORY: CUSTOMER_SEGMENT
+----------------------------------------------------------------------
+                  Ticket_Count  Percentage
+customer_segment                          
+Individual              376038       25.07
+Corporate               374995       25.00
+Small Business          374879       24.99
+Enterprise              374088       24.94
+
+======================================================================
+END OF CATEGORICAL ANALYSIS
+======================================================================

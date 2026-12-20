@@ -1,0 +1,105 @@
+==========================================================================================
+BIVARIATE ANALYSIS: CATEGORICAL VS NUMERICAL VARIABLES
+==========================================================================================
+
+
+AVERAGE RESOLUTION TIME BY TICKET CATEGORY
+------------------------------------------------------------------------------------------
+Grouping variable: category
+Numerical variable: resolution_time_hours
+Valid observations: 1,345,458
+Missing or excluded observations: 154,542
+
+               category  ticket_count   mean  median  minimum  maximum  standard_deviation
+               Security        118584 25.757   6.640    0.050 6751.130              95.700
+                Refunds        109742 25.298  10.540    0.050 4101.830              80.189
+          Bugs & Errors        115957 15.539   4.460    0.050 3459.750              59.429
+     Account Management        129991 13.181   1.000    0.050 5584.460              66.058
+              Data Sync        128460 11.840   2.030    0.050 7160.780              52.070
+                Billing        128159 10.440   1.500    0.050 3132.460              46.732
+           Subscription        128424 10.272   1.500    0.050 3323.410              43.285
+Authentication & Access        122910  8.493   1.500    0.050 4570.210              40.944
+            Performance        115690  8.268   2.620    0.050 2348.370              29.721
+    Onboarding & How-To        128251  7.759   0.630    0.050 3271.070              38.915
+     Integrations & API        119290  6.168   1.500    0.050 1878.530              22.493
+
+
+
+CUSTOMER SATISFACTION BY PRIORITY
+------------------------------------------------------------------------------------------
+Grouping variable: priority
+Numerical variable: customer_satisfaction_score
+Valid observations: 1,346,056
+Missing or excluded observations: 153,944
+
+priority  ticket_count  mean  median  minimum  maximum  standard_deviation
+     Low        377099 3.984   4.000    1.000    5.000               0.880
+  Medium        450090 3.689   4.000    1.000    5.000               0.981
+    High        356112 3.436   4.000    1.000    5.000               1.046
+  Urgent        162755 3.115   3.000    1.000    5.000               1.118
+
+
+
+RESOLUTION TIME BY ESCALATION STATUS
+------------------------------------------------------------------------------------------
+Grouping variable: escalated_to_human
+Numerical variable: resolution_time_hours
+Valid observations: 1,345,458
+Missing or excluded observations: 154,542
+
+escalated_to_human  ticket_count   mean  median  minimum  maximum  standard_deviation
+               Yes        410230 30.533  14.330    0.050 7160.780              91.179
+                No        935228  5.057   1.500    0.050 4199.030              26.510
+
+
+
+FIRST RESPONSE TIME BY SUPPORT CHANNEL
+------------------------------------------------------------------------------------------
+Grouping variable: channel
+Numerical variable: first_response_time_hours
+Valid observations: 1,500,000
+Missing or excluded observations: 0
+
+     channel  ticket_count  mean  median  minimum  maximum  standard_deviation
+Self-Service        225301 3.014   0.450    0.020  145.350               6.822
+Social Media        104886 2.995   0.450    0.020  146.610               6.750
+       Phone        209717 2.983   0.450    0.020  131.460               6.742
+        Chat        450518 2.977   0.450    0.020  150.450               6.750
+       Email        509578 2.977   0.450    0.020  139.330               6.776
+
+
+
+AVERAGE ISSUE COMPLEXITY BY ASSIGNED TEAM
+------------------------------------------------------------------------------------------
+Grouping variable: assigned_team
+Numerical variable: issue_complexity_score
+Valid observations: 1,500,000
+Missing or excluded observations: 0
+
+ assigned_team  ticket_count  mean  median  minimum  maximum  standard_deviation
+   Engineering        141538 7.372   7.000        4       10               1.443
+      Security         83087 6.882   7.000        1       10               1.879
+       Billing        131321 6.116   6.000        1       10               2.032
+Tier 2 Support        225039 6.087   6.000        1       10               1.761
+Tier 1 Support        203362 4.695   5.000        1       10               2.118
+  AI Assistant        715653 3.298   3.000        1       10               2.066
+
+
+
+AVERAGE REOPEN COUNT BY CUSTOMER SEGMENT
+------------------------------------------------------------------------------------------
+Grouping variable: customer_segment
+Numerical variable: reopen_count
+Valid observations: 1,500,000
+Missing or excluded observations: 0
+
+customer_segment  ticket_count  mean  median  minimum  maximum  standard_deviation
+       Corporate        374995 0.313   0.000        0        8               1.002
+      Individual        376038 0.312   0.000        0        8               1.002
+  Small Business        374879 0.310   0.000        0        8               0.995
+      Enterprise        374088 0.306   0.000        0        8               0.989
+
+
+==========================================================================================
+END OF BIVARIATE ANALYSIS
+==========================================================================================

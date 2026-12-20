@@ -1,0 +1,597 @@
+================================================================================
+CUSTOMER SUPPORT CORRELATION ANALYSIS
+================================================================================
+
+PEARSON CORRELATION MATRIX
+                             first_response_time_hours  resolution_time_hours  resolution_wallclock_hours  paused_hours  customer_satisfaction_score  customer_age  customer_tenure_months  previous_tickets  issue_complexity_score  reopen_count  sla_target_hours
+first_response_time_hours                        1.000                  0.356                       0.330         0.000                       -0.366         0.001                   0.001            -0.001                   0.369         0.070            -0.015
+resolution_time_hours                            0.356                  1.000                       0.414        -0.003                       -0.183         0.000                   0.001            -0.000                   0.182         0.033            -0.008
+resolution_wallclock_hours                       0.330                  0.414                       1.000         0.694                       -0.262         0.001                   0.000             0.001                   0.180         0.425            -0.030
+paused_hours                                     0.000                 -0.003                       0.694         1.000                        0.002        -0.000                  -0.001             0.001                   0.001        -0.004            -0.000
+customer_satisfaction_score                     -0.366                 -0.183                      -0.262         0.002                        1.000         0.000                   0.001            -0.001                  -0.452        -0.304             0.267
+customer_age                                     0.001                  0.000                       0.001        -0.000                        0.000         1.000                  -0.000             0.000                   0.001         0.001             0.001
+customer_tenure_months                           0.001                  0.001                       0.000        -0.001                        0.001        -0.000                   1.000             0.001                   0.000        -0.000            -0.000
+previous_tickets                                -0.001                 -0.000                       0.001         0.001                       -0.001         0.000                   0.001             1.000                   0.001         0.001            -0.001
+issue_complexity_score                           0.369                  0.182                       0.180         0.001                       -0.452         0.001                   0.000             0.001                   1.000         0.054            -0.380
+reopen_count                                     0.070                  0.033                       0.425        -0.004                       -0.304         0.001                  -0.000             0.001                   0.054         1.000            -0.047
+sla_target_hours                                -0.015                 -0.008                      -0.030        -0.000                        0.267         0.001                  -0.000            -0.001                  -0.380        -0.047             1.000
+
+SPEARMAN CORRELATION MATRIX
+                             first_response_time_hours  resolution_time_hours  resolution_wallclock_hours  paused_hours  customer_satisfaction_score  customer_age  customer_tenure_months  previous_tickets  issue_complexity_score  reopen_count  sla_target_hours
+first_response_time_hours                        1.000                  0.937                       0.568         0.000                       -0.508         0.001                   0.000             0.000                   0.672         0.102            -0.165
+resolution_time_hours                            0.937                  1.000                       0.582        -0.000                       -0.533         0.001                   0.000             0.000                   0.686         0.091            -0.180
+resolution_wallclock_hours                       0.568                  0.582                       1.000         0.333                       -0.405         0.002                   0.001             0.001                   0.386         0.457            -0.086
+paused_hours                                     0.000                 -0.000                       0.333         1.000                       -0.001         0.001                  -0.000             0.001                   0.001        -0.001            -0.001
+customer_satisfaction_score                     -0.508                 -0.533                      -0.405        -0.001                        1.000         0.000                   0.001            -0.001                  -0.452        -0.237             0.263
+customer_age                                     0.001                  0.001                       0.002         0.001                        0.000         1.000                  -0.000             0.000                   0.001         0.001             0.001
+customer_tenure_months                           0.000                  0.000                       0.001        -0.000                        0.001        -0.000                   1.000             0.001                   0.000         0.000            -0.000
+previous_tickets                                 0.000                  0.000                       0.001         0.001                       -0.001         0.000                   0.001             1.000                   0.001         0.000            -0.001
+issue_complexity_score                           0.672                  0.686                       0.386         0.001                       -0.452         0.001                   0.000             0.001                   1.000         0.068            -0.382
+reopen_count                                     0.102                  0.091                       0.457        -0.001                       -0.237         0.001                   0.000             0.000                   0.068         1.000            -0.060
+sla_target_hours                                -0.165                 -0.180                      -0.086        -0.001                        0.263         0.001                  -0.000            -0.001                  -0.382        -0.060             1.000
+
+PEARSON CORRELATION RELATIONSHIPS
+--------------------------------------------------------------------------------
+resolution_wallclock_hours vs paused_hours
+Correlation: 0.6944
+Strength: Moderate or stronger
+Direction: Positive
+
+customer_satisfaction_score vs issue_complexity_score
+Correlation: -0.4519
+Strength: Moderate or stronger
+Direction: Negative
+
+resolution_wallclock_hours vs reopen_count
+Correlation: 0.4247
+Strength: Moderate or stronger
+Direction: Positive
+
+resolution_time_hours vs resolution_wallclock_hours
+Correlation: 0.4136
+Strength: Moderate or stronger
+Direction: Positive
+
+issue_complexity_score vs sla_target_hours
+Correlation: -0.3799
+Strength: Moderate or stronger
+Direction: Negative
+
+first_response_time_hours vs issue_complexity_score
+Correlation: 0.3693
+Strength: Moderate or stronger
+Direction: Positive
+
+first_response_time_hours vs customer_satisfaction_score
+Correlation: -0.3658
+Strength: Moderate or stronger
+Direction: Negative
+
+first_response_time_hours vs resolution_time_hours
+Correlation: 0.3557
+Strength: Moderate or stronger
+Direction: Positive
+
+first_response_time_hours vs resolution_wallclock_hours
+Correlation: 0.3296
+Strength: Moderate or stronger
+Direction: Positive
+
+customer_satisfaction_score vs reopen_count
+Correlation: -0.3040
+Strength: Moderate or stronger
+Direction: Negative
+
+customer_satisfaction_score vs sla_target_hours
+Correlation: 0.2667
+Strength: Weak
+Direction: Positive
+
+resolution_wallclock_hours vs customer_satisfaction_score
+Correlation: -0.2618
+Strength: Weak
+Direction: Negative
+
+resolution_time_hours vs customer_satisfaction_score
+Correlation: -0.1825
+Strength: Weak
+Direction: Negative
+
+resolution_time_hours vs issue_complexity_score
+Correlation: 0.1820
+Strength: Weak
+Direction: Positive
+
+resolution_wallclock_hours vs issue_complexity_score
+Correlation: 0.1798
+Strength: Weak
+Direction: Positive
+
+first_response_time_hours vs reopen_count
+Correlation: 0.0702
+Strength: Very weak
+Direction: Positive
+
+issue_complexity_score vs reopen_count
+Correlation: 0.0540
+Strength: Very weak
+Direction: Positive
+
+reopen_count vs sla_target_hours
+Correlation: -0.0466
+Strength: Very weak
+Direction: Negative
+
+resolution_time_hours vs reopen_count
+Correlation: 0.0328
+Strength: Very weak
+Direction: Positive
+
+resolution_wallclock_hours vs sla_target_hours
+Correlation: -0.0298
+Strength: Very weak
+Direction: Negative
+
+first_response_time_hours vs sla_target_hours
+Correlation: -0.0154
+Strength: Very weak
+Direction: Negative
+
+resolution_time_hours vs sla_target_hours
+Correlation: -0.0079
+Strength: Very weak
+Direction: Negative
+
+paused_hours vs reopen_count
+Correlation: -0.0037
+Strength: Very weak
+Direction: Negative
+
+resolution_time_hours vs paused_hours
+Correlation: -0.0032
+Strength: Very weak
+Direction: Negative
+
+paused_hours vs customer_satisfaction_score
+Correlation: 0.0017
+Strength: Very weak
+Direction: Positive
+
+previous_tickets vs issue_complexity_score
+Correlation: 0.0015
+Strength: Very weak
+Direction: Positive
+
+paused_hours vs issue_complexity_score
+Correlation: 0.0014
+Strength: Very weak
+Direction: Positive
+
+resolution_time_hours vs customer_tenure_months
+Correlation: 0.0013
+Strength: Very weak
+Direction: Positive
+
+customer_tenure_months vs previous_tickets
+Correlation: 0.0013
+Strength: Very weak
+Direction: Positive
+
+customer_age vs sla_target_hours
+Correlation: 0.0012
+Strength: Very weak
+Direction: Positive
+
+first_response_time_hours vs customer_age
+Correlation: 0.0012
+Strength: Very weak
+Direction: Positive
+
+resolution_wallclock_hours vs previous_tickets
+Correlation: 0.0009
+Strength: Very weak
+Direction: Positive
+
+customer_age vs reopen_count
+Correlation: 0.0008
+Strength: Very weak
+Direction: Positive
+
+first_response_time_hours vs customer_tenure_months
+Correlation: 0.0008
+Strength: Very weak
+Direction: Positive
+
+previous_tickets vs sla_target_hours
+Correlation: -0.0008
+Strength: Very weak
+Direction: Negative
+
+customer_satisfaction_score vs customer_tenure_months
+Correlation: 0.0008
+Strength: Very weak
+Direction: Positive
+
+resolution_wallclock_hours vs customer_age
+Correlation: 0.0007
+Strength: Very weak
+Direction: Positive
+
+first_response_time_hours vs previous_tickets
+Correlation: -0.0007
+Strength: Very weak
+Direction: Negative
+
+customer_satisfaction_score vs previous_tickets
+Correlation: -0.0007
+Strength: Very weak
+Direction: Negative
+
+customer_age vs issue_complexity_score
+Correlation: 0.0006
+Strength: Very weak
+Direction: Positive
+
+previous_tickets vs reopen_count
+Correlation: 0.0006
+Strength: Very weak
+Direction: Positive
+
+paused_hours vs customer_tenure_months
+Correlation: -0.0006
+Strength: Very weak
+Direction: Negative
+
+paused_hours vs previous_tickets
+Correlation: 0.0005
+Strength: Very weak
+Direction: Positive
+
+resolution_time_hours vs customer_age
+Correlation: 0.0004
+Strength: Very weak
+Direction: Positive
+
+customer_age vs previous_tickets
+Correlation: 0.0002
+Strength: Very weak
+Direction: Positive
+
+paused_hours vs customer_age
+Correlation: -0.0002
+Strength: Very weak
+Direction: Negative
+
+customer_age vs customer_tenure_months
+Correlation: -0.0002
+Strength: Very weak
+Direction: Negative
+
+resolution_wallclock_hours vs customer_tenure_months
+Correlation: 0.0002
+Strength: Very weak
+Direction: Positive
+
+paused_hours vs sla_target_hours
+Correlation: -0.0001
+Strength: Very weak
+Direction: Negative
+
+customer_satisfaction_score vs customer_age
+Correlation: 0.0001
+Strength: Very weak
+Direction: Positive
+
+customer_tenure_months vs reopen_count
+Correlation: -0.0001
+Strength: Very weak
+Direction: Negative
+
+customer_tenure_months vs sla_target_hours
+Correlation: -0.0001
+Strength: Very weak
+Direction: Negative
+
+first_response_time_hours vs paused_hours
+Correlation: 0.0000
+Strength: Very weak
+Direction: Positive
+
+resolution_time_hours vs previous_tickets
+Correlation: -0.0000
+Strength: Very weak
+Direction: Negative
+
+customer_tenure_months vs issue_complexity_score
+Correlation: 0.0000
+Strength: Very weak
+Direction: Positive
+
+
+SPEARMAN CORRELATION RELATIONSHIPS
+--------------------------------------------------------------------------------
+first_response_time_hours vs resolution_time_hours
+Correlation: 0.9368
+Strength: Moderate or stronger
+Direction: Positive
+
+resolution_time_hours vs issue_complexity_score
+Correlation: 0.6864
+Strength: Moderate or stronger
+Direction: Positive
+
+first_response_time_hours vs issue_complexity_score
+Correlation: 0.6722
+Strength: Moderate or stronger
+Direction: Positive
+
+resolution_time_hours vs resolution_wallclock_hours
+Correlation: 0.5823
+Strength: Moderate or stronger
+Direction: Positive
+
+first_response_time_hours vs resolution_wallclock_hours
+Correlation: 0.5675
+Strength: Moderate or stronger
+Direction: Positive
+
+resolution_time_hours vs customer_satisfaction_score
+Correlation: -0.5331
+Strength: Moderate or stronger
+Direction: Negative
+
+first_response_time_hours vs customer_satisfaction_score
+Correlation: -0.5083
+Strength: Moderate or stronger
+Direction: Negative
+
+resolution_wallclock_hours vs reopen_count
+Correlation: 0.4572
+Strength: Moderate or stronger
+Direction: Positive
+
+customer_satisfaction_score vs issue_complexity_score
+Correlation: -0.4518
+Strength: Moderate or stronger
+Direction: Negative
+
+resolution_wallclock_hours vs customer_satisfaction_score
+Correlation: -0.4048
+Strength: Moderate or stronger
+Direction: Negative
+
+resolution_wallclock_hours vs issue_complexity_score
+Correlation: 0.3858
+Strength: Moderate or stronger
+Direction: Positive
+
+issue_complexity_score vs sla_target_hours
+Correlation: -0.3821
+Strength: Moderate or stronger
+Direction: Negative
+
+resolution_wallclock_hours vs paused_hours
+Correlation: 0.3329
+Strength: Moderate or stronger
+Direction: Positive
+
+customer_satisfaction_score vs sla_target_hours
+Correlation: 0.2629
+Strength: Weak
+Direction: Positive
+
+customer_satisfaction_score vs reopen_count
+Correlation: -0.2375
+Strength: Weak
+Direction: Negative
+
+resolution_time_hours vs sla_target_hours
+Correlation: -0.1800
+Strength: Weak
+Direction: Negative
+
+first_response_time_hours vs sla_target_hours
+Correlation: -0.1650
+Strength: Weak
+Direction: Negative
+
+first_response_time_hours vs reopen_count
+Correlation: 0.1018
+Strength: Weak
+Direction: Positive
+
+resolution_time_hours vs reopen_count
+Correlation: 0.0914
+Strength: Very weak
+Direction: Positive
+
+resolution_wallclock_hours vs sla_target_hours
+Correlation: -0.0861
+Strength: Very weak
+Direction: Negative
+
+issue_complexity_score vs reopen_count
+Correlation: 0.0681
+Strength: Very weak
+Direction: Positive
+
+reopen_count vs sla_target_hours
+Correlation: -0.0597
+Strength: Very weak
+Direction: Negative
+
+resolution_wallclock_hours vs customer_age
+Correlation: 0.0019
+Strength: Very weak
+Direction: Positive
+
+previous_tickets vs issue_complexity_score
+Correlation: 0.0014
+Strength: Very weak
+Direction: Positive
+
+customer_age vs sla_target_hours
+Correlation: 0.0013
+Strength: Very weak
+Direction: Positive
+
+customer_age vs reopen_count
+Correlation: 0.0012
+Strength: Very weak
+Direction: Positive
+
+customer_tenure_months vs previous_tickets
+Correlation: 0.0010
+Strength: Very weak
+Direction: Positive
+
+first_response_time_hours vs customer_age
+Correlation: 0.0009
+Strength: Very weak
+Direction: Positive
+
+resolution_time_hours vs customer_age
+Correlation: 0.0008
+Strength: Very weak
+Direction: Positive
+
+paused_hours vs customer_age
+Correlation: 0.0008
+Strength: Very weak
+Direction: Positive
+
+previous_tickets vs sla_target_hours
+Correlation: -0.0008
+Strength: Very weak
+Direction: Negative
+
+customer_satisfaction_score vs customer_tenure_months
+Correlation: 0.0007
+Strength: Very weak
+Direction: Positive
+
+paused_hours vs reopen_count
+Correlation: -0.0007
+Strength: Very weak
+Direction: Negative
+
+paused_hours vs customer_satisfaction_score
+Correlation: -0.0007
+Strength: Very weak
+Direction: Negative
+
+resolution_wallclock_hours vs previous_tickets
+Correlation: 0.0007
+Strength: Very weak
+Direction: Positive
+
+paused_hours vs previous_tickets
+Correlation: 0.0007
+Strength: Very weak
+Direction: Positive
+
+paused_hours vs sla_target_hours
+Correlation: -0.0006
+Strength: Very weak
+Direction: Negative
+
+customer_age vs issue_complexity_score
+Correlation: 0.0006
+Strength: Very weak
+Direction: Positive
+
+customer_satisfaction_score vs previous_tickets
+Correlation: -0.0006
+Strength: Very weak
+Direction: Negative
+
+paused_hours vs issue_complexity_score
+Correlation: 0.0006
+Strength: Very weak
+Direction: Positive
+
+resolution_wallclock_hours vs customer_tenure_months
+Correlation: 0.0006
+Strength: Very weak
+Direction: Positive
+
+first_response_time_hours vs previous_tickets
+Correlation: 0.0004
+Strength: Very weak
+Direction: Positive
+
+resolution_time_hours vs previous_tickets
+Correlation: 0.0004
+Strength: Very weak
+Direction: Positive
+
+customer_age vs previous_tickets
+Correlation: 0.0004
+Strength: Very weak
+Direction: Positive
+
+previous_tickets vs reopen_count
+Correlation: 0.0004
+Strength: Very weak
+Direction: Positive
+
+customer_satisfaction_score vs customer_age
+Correlation: 0.0003
+Strength: Very weak
+Direction: Positive
+
+resolution_time_hours vs customer_tenure_months
+Correlation: 0.0003
+Strength: Very weak
+Direction: Positive
+
+customer_age vs customer_tenure_months
+Correlation: -0.0002
+Strength: Very weak
+Direction: Negative
+
+resolution_time_hours vs paused_hours
+Correlation: -0.0002
+Strength: Very weak
+Direction: Negative
+
+first_response_time_hours vs customer_tenure_months
+Correlation: 0.0002
+Strength: Very weak
+Direction: Positive
+
+customer_tenure_months vs reopen_count
+Correlation: 0.0001
+Strength: Very weak
+Direction: Positive
+
+customer_tenure_months vs issue_complexity_score
+Correlation: 0.0001
+Strength: Very weak
+Direction: Positive
+
+first_response_time_hours vs paused_hours
+Correlation: 0.0001
+Strength: Very weak
+Direction: Positive
+
+paused_hours vs customer_tenure_months
+Correlation: -0.0000
+Strength: Very weak
+Direction: Negative
+
+customer_tenure_months vs sla_target_hours
+Correlation: -0.0000
+Strength: Very weak
+Direction: Negative
+
+
+================================================================================
+INTERPRETATION NOTES
+================================================================================
+1. Correlation measures association, not causation.
+2. Pearson measures linear relationships.
+3. Spearman measures monotonic relationships.
+4. Negative resolution times were excluded.
+5. Missing values are handled pairwise.
+6. Correlation does not establish business impact.

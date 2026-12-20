@@ -1,0 +1,134 @@
+================================================================================
+NUMERICAL DISTRIBUTION AND OUTLIER ANALYSIS
+================================================================================
+
+VARIABLE: FIRST_RESPONSE_TIME_HOURS
+--------------------------------------------------------------------------------
+Valid observations: 1,500,000
+Missing observations: 0
+Mean: 2.9848
+Median: 0.4500
+Standard deviation: 6.7687
+Minimum: 0.0200
+Maximum: 150.4500
+25th percentile: 0.1900
+75th percentile: 2.3200
+IQR: 2.1300
+IQR outlier count: 211,055
+
+VARIABLE: RESOLUTION_TIME_HOURS
+--------------------------------------------------------------------------------
+Valid observations: 1,345,458
+Missing observations: 152,745
+Negative resolution values excluded: 1,797
+Mean: 12.8249
+Median: 1.8400
+Standard deviation: 56.2216
+Minimum: 0.0500
+Maximum: 7160.7800
+25th percentile: 0.7100
+75th percentile: 10.0400
+IQR: 9.3300
+IQR outlier count: 183,380
+
+VARIABLE: RESOLUTION_WALLCLOCK_HOURS
+--------------------------------------------------------------------------------
+Valid observations: 1,347,255
+Missing observations: 152,745
+Mean: 105.5612
+Median: 29.0500
+Standard deviation: 228.3875
+Minimum: 0.0500
+Maximum: 10025.0900
+25th percentile: 7.7700
+75th percentile: 102.2300
+IQR: 94.4600
+IQR outlier count: 168,258
+
+VARIABLE: PAUSED_HOURS
+--------------------------------------------------------------------------------
+Valid observations: 1,500,000
+Missing observations: 0
+Mean: 21.0312
+Median: 0.0000
+Standard deviation: 150.2322
+Minimum: 0.0000
+Maximum: 2879.9600
+25th percentile: 0.0000
+75th percentile: 5.6400
+IQR: 5.6400
+IQR outlier count: 270,949
+
+VARIABLE: CUSTOMER_SATISFACTION_SCORE
+--------------------------------------------------------------------------------
+Valid observations: 1,346,056
+Missing observations: 153,944
+Mean: 3.6352
+Median: 4.0000
+Standard deviation: 1.0285
+Minimum: 1.0000
+Maximum: 5.0000
+25th percentile: 3.0000
+75th percentile: 4.0000
+IQR: 1.0000
+IQR outlier count: 40,357
+
+VARIABLE: CUSTOMER_AGE
+--------------------------------------------------------------------------------
+Valid observations: 1,500,000
+Missing observations: 0
+Mean: 46.0029
+Median: 46.0000
+Standard deviation: 16.4539
+Minimum: 18.0000
+Maximum: 74.0000
+25th percentile: 32.0000
+75th percentile: 60.0000
+IQR: 28.0000
+IQR outlier count: 0
+
+VARIABLE: CUSTOMER_TENURE_MONTHS
+--------------------------------------------------------------------------------
+Valid observations: 1,500,000
+Missing observations: 0
+Mean: 35.4825
+Median: 35.0000
+Standard deviation: 20.7805
+Minimum: 0.0000
+Maximum: 71.0000
+25th percentile: 17.0000
+75th percentile: 53.0000
+IQR: 36.0000
+IQR outlier count: 0
+
+VARIABLE: ISSUE_COMPLEXITY_SCORE
+--------------------------------------------------------------------------------
+Valid observations: 1,500,000
+Missing observations: 0
+Mean: 4.7354
+Median: 5.0000
+Standard deviation: 2.4902
+Minimum: 1.0000
+Maximum: 10.0000
+25th percentile: 3.0000
+75th percentile: 7.0000
+IQR: 4.0000
+IQR outlier count: 0
+
+VARIABLE: REOPEN_COUNT
+--------------------------------------------------------------------------------
+Valid observations: 1,500,000
+Missing observations: 0
+Mean: 0.3103
+Median: 0.0000
+Standard deviation: 0.9969
+Minimum: 0.0000
+Maximum: 8.0000
+25th percentile: 0.0000
+75th percentile: 0.0000
+IQR: 0.0000
+IQR outlier count: 170,432
+
+================================================================================
+END OF NUMERICAL ANALYSIS
+================================================================================

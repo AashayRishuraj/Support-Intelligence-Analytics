@@ -1,0 +1,235 @@
+POST-HOC PAIRWISE ANALYSIS REPORT
+Method: Dunn's test with Holm correction
+Significance level: 0.05
+
+==========================================================================================
+POST-HOC TEST 1: RESOLUTION TIME BY CATEGORY
+==========================================================================================
+
+GROUP-LEVEL STATISTICS
+------------------------------------------------------------------------------------------
+               category  count  mean_value  median_value    mean_rank
+     Account Management 129991    13.18052       1.00000 545477.86199
+Authentication & Access 122910     8.49349       1.50000 570266.25155
+                Billing 128159    10.44049       1.50000 619681.62348
+          Bugs & Errors 115957    15.53889       4.46000 835671.59256
+              Data Sync 128460    11.83981       2.03000 693825.73538
+     Integrations & API 119290     6.16788       1.50000 622071.45844
+    Onboarding & How-To 128251     7.75861       0.63000 446309.66970
+            Performance 115690     8.26802       2.62000 732069.98919
+                Refunds 109742    25.29799      10.54000 875812.69775
+               Security 118584    25.75707       6.64000 893057.54578
+           Subscription 128424    10.27235       1.50000 627036.47298
+
+PAIRWISE DUNN TEST RESULTS
+------------------------------------------------------------------------------------------
+                Group A                 Group B    N A    N B    Mean A    Mean B  Median A  Median B  Mean Rank A  Mean Rank B  Z Statistic    Raw P Value  Holm Adjusted P Value  Significant
+     Account Management                 Billing 129991 128159 13.180518 10.440488         1       1.5    545477.86    619681.62   -48.596575              0                      0         True
+     Account Management           Bugs & Errors 129991 115957 13.180518 15.538887         1      4.46    545477.86    835671.59   -185.20645              0                      0         True
+     Account Management               Data Sync 129991 128460 13.180518 11.839809         1      2.03    545477.86    693825.74    -97.21145              0                      0         True
+     Account Management      Integrations & API 129991 119290 13.180518 6.1678812         1       1.5    545477.86    622071.46   -49.248288              0                      0         True
+     Account Management             Performance 129991 115690 13.180518 8.2680179         1      2.62    545477.86    732069.99   -119.01363              0                      0         True
+     Account Management     Onboarding & How-To 129991 128251 13.180518 7.7586135         1      0.63    545477.86    446309.67    64.957692              0                      0         True
+     Account Management                 Refunds 129991 109742 13.180518 25.297993         1     10.54    545477.86     875812.7   -207.73905              0                      0         True
+     Account Management                Security 129991 118584 13.180518 25.757072         1      6.64    545477.86    893057.55    -223.1413              0                      0         True
+Authentication & Access             Performance 122910 115690 8.4934935 8.2680179       1.5      2.62    570266.25    732069.99   -101.83087              0                      0         True
+     Account Management            Subscription 129991 128424 13.180518 10.272354         1       1.5    545477.86    627036.47    -53.44109              0                      0         True
+Authentication & Access           Bugs & Errors 122910 115957 8.4934935 15.538887       1.5      4.46    570266.25    835671.59   -167.13149              0                      0         True
+Authentication & Access               Data Sync 122910 128460 8.4934935 11.839809       1.5      2.03    570266.25    693825.74   -79.832832              0                      0         True
+Authentication & Access     Onboarding & How-To 122910 128251 8.4934935 7.7586135       1.5      0.63    570266.25    446309.67    80.057511              0                      0         True
+                Billing           Bugs & Errors 128159 115957 10.440488 15.538887       1.5      4.46    619681.62    835671.59    -137.3862              0                      0         True
+Authentication & Access                Security 122910 118584 8.4934935 25.757072       1.5      6.64    570266.25    893057.55   -204.43719              0                      0         True
+Authentication & Access                 Refunds 122910 109742 8.4934935 25.297993       1.5     10.54    570266.25     875812.7   -189.66557              0                      0         True
+          Bugs & Errors             Performance 115957 115690 15.538887 8.2680179      4.46      2.62    835671.59    732069.99    64.273824              0                      0         True
+          Bugs & Errors     Onboarding & How-To 115957 128251 15.538887 7.7586135      4.46      0.63    835671.59    446309.67    247.70627              0                      0         True
+          Bugs & Errors               Data Sync 115957 128460 15.538887 11.839809      4.46      2.03    835671.59    693825.74    90.275105              0                      0         True
+                Billing               Data Sync 128159 128460 10.440488 11.839809       1.5      2.03    619681.62    693825.74   -48.414492              0                      0         True
+                Billing             Performance 128159 115690 10.440488 8.2680179       1.5      2.62    619681.62    732069.99   -71.444358              0                      0         True
+                Billing     Onboarding & How-To 128159 128251 10.440488 7.7586135       1.5      0.63    619681.62    446309.67    113.16208              0                      0         True
+                Billing                Security 128159 118584 10.440488 25.757072       1.5      6.64    619681.62    893057.55   -174.90815              0                      0         True
+                Billing                 Refunds 128159 109742 10.440488 25.297993       1.5     10.54    619681.62     875812.7   -160.54979              0                      0         True
+          Bugs & Errors      Integrations & API 115957 119290 15.538887 6.1678812      4.46       1.5    835671.59    622071.46    133.52869              0                      0         True
+     Integrations & API             Performance 119290 115690 6.1678812 8.2680179       1.5      2.62    622071.46    732069.99   -68.723611              0                      0         True
+              Data Sync                Security 128460 118584 11.839809 25.757072      2.03      6.64    693825.74    893057.55   -127.54198              0                      0         True
+              Data Sync            Subscription 128460 128424 11.839809 10.272354      2.03       1.5    693825.74    627036.47    43.634478              0                      0         True
+              Data Sync                 Refunds 128460 109742 11.839809 25.297993      2.03     10.54    693825.74     875812.7   -114.13598              0                      0         True
+              Data Sync     Onboarding & How-To 128460 128251 11.839809 7.7586135      2.03      0.63    693825.74    446309.67    161.65163              0                      0         True
+              Data Sync      Integrations & API 128460 119290 11.839809 6.1678812      2.03       1.5    693825.74    622071.46     46.00569              0                      0         True
+          Bugs & Errors            Subscription 115957 128424 15.538887 10.272354      4.46       1.5    835671.59    627036.47    132.77304              0                      0         True
+                Refunds            Subscription 109742 128424 25.297993 10.272354     10.54       1.5     875812.7    627036.47    156.01384              0                      0         True
+               Security            Subscription 118584 128424 25.757072 10.272354      6.64       1.5    893057.55    627036.47    170.28692              0                      0         True
+            Performance            Subscription 115690 128424 8.2680179 10.272354      2.62       1.5    732069.99    627036.47    66.801647              0                      0         True
+     Integrations & API                Security 119290 118584 6.1678812 25.757072       1.5      6.64    622071.46    893057.55   -170.36218              0                      0         True
+    Onboarding & How-To                Security 128251 118584 7.7586135 25.757072      0.63      6.64    446309.67    893057.55   -285.88223              0                      0         True
+            Performance                Security 115690 118584 8.2680179 25.757072      2.62      6.64    732069.99    893057.55   -100.43286              0                      0         True
+            Performance                 Refunds 115690 109742 8.2680179 25.297993      2.62     10.54    732069.99     875812.7   -87.942133              0                      0         True
+     Integrations & API     Onboarding & How-To 119290 128251 6.1678812 7.7586135       1.5      0.63    622071.46    446309.67    112.64655              0                      0         True
+    Onboarding & How-To             Performance 128251 115690 7.7586135 8.2680179      0.63      2.62    446309.67    732069.99    -181.6864              0                      0         True
+    Onboarding & How-To                 Refunds 128251 109742 7.7586135 25.297993      0.63     10.54    446309.67     875812.7    -269.2685              0                      0         True
+     Integrations & API                 Refunds 119290 109742 6.1678812 25.297993       1.5     10.54    622071.46     875812.7   -156.39254              0                      0         True
+    Onboarding & How-To            Subscription 128251 128424 7.7586135 10.272354      0.63       1.5    446309.67    627036.47    -118.0236              0                      0         True
+Authentication & Access            Subscription 122910 128424 8.4934935 10.272354       1.5       1.5    570266.25    627036.47   -36.677209 1.6862492e-294         1.8548741e-293         True
+          Bugs & Errors                Security 115957 118584 15.538887 25.757072      4.46      6.64    835671.59    893057.55   -35.821383 5.1322715e-281         5.1322715e-280         True
+Authentication & Access      Integrations & API 122910 119290 8.4934935 6.1678812       1.5       1.5    570266.25    622071.46   -32.859926 8.2181085e-237         7.3962977e-236         True
+Authentication & Access                 Billing 122910 128159 8.4934935 10.440488       1.5       1.5    570266.25    619681.62   -31.909375 1.9792405e-223         1.5833924e-222         True
+          Bugs & Errors                 Refunds 115957 109742 15.538887 25.297993      4.46     10.54    835671.59     875812.7     -24.5722 2.5049402e-133         1.7534582e-132         True
+              Data Sync             Performance 128460 115690 11.839809 8.2680179      2.03      2.62    693825.74    732069.99   -24.325081 1.0642686e-130         6.3856114e-130         True
+     Account Management Authentication & Access 129991 122910 13.180518 8.4934935         1       1.5    545477.86    570266.25   -16.062306  4.6879348e-58          2.3439674e-57         True
+                Refunds                Security 109742 118584 25.297993 25.757072     10.54      6.64     875812.7    893057.55   -10.613675  2.5742123e-26          1.0296849e-25         True
+                Billing            Subscription 128159 128424 10.440488 10.272354       1.5       1.5    619681.62    627036.47   -4.8022206  1.5691567e-06          4.7074702e-06         True
+     Integrations & API            Subscription 119290 128424 6.1678812 10.272354       1.5       1.5    622071.46    627036.47   -3.1831343      0.0014569              0.0029138         True
+                Billing      Integrations & API 128159 119290 10.440488 6.1678812       1.5       1.5    619681.62    622071.46   -1.5313915     0.12567266             0.12567266        False
+
+SIGNIFICANT PAIRWISE DIFFERENCES
+------------------------------------------------------------------------------------------
+Account Management vs Billing: Billing has a higher mean rank than Account Management; adjusted p-value = 0
+Account Management vs Bugs & Errors: Bugs & Errors has a higher mean rank than Account Management; adjusted p-value = 0
+Account Management vs Data Sync: Data Sync has a higher mean rank than Account Management; adjusted p-value = 0
+Account Management vs Integrations & API: Integrations & API has a higher mean rank than Account Management; adjusted p-value = 0
+Account Management vs Performance: Performance has a higher mean rank than Account Management; adjusted p-value = 0
+Account Management vs Onboarding & How-To: Account Management has a higher mean rank than Onboarding & How-To; adjusted p-value = 0
+Account Management vs Refunds: Refunds has a higher mean rank than Account Management; adjusted p-value = 0
+Account Management vs Security: Security has a higher mean rank than Account Management; adjusted p-value = 0
+Authentication & Access vs Performance: Performance has a higher mean rank than Authentication & Access; adjusted p-value = 0
+Account Management vs Subscription: Subscription has a higher mean rank than Account Management; adjusted p-value = 0
+Authentication & Access vs Bugs & Errors: Bugs & Errors has a higher mean rank than Authentication & Access; adjusted p-value = 0
+Authentication & Access vs Data Sync: Data Sync has a higher mean rank than Authentication & Access; adjusted p-value = 0
+Authentication & Access vs Onboarding & How-To: Authentication & Access has a higher mean rank than Onboarding & How-To; adjusted p-value = 0
+Billing vs Bugs & Errors: Bugs & Errors has a higher mean rank than Billing; adjusted p-value = 0
+Authentication & Access vs Security: Security has a higher mean rank than Authentication & Access; adjusted p-value = 0
+Authentication & Access vs Refunds: Refunds has a higher mean rank than Authentication & Access; adjusted p-value = 0
+Bugs & Errors vs Performance: Bugs & Errors has a higher mean rank than Performance; adjusted p-value = 0
+Bugs & Errors vs Onboarding & How-To: Bugs & Errors has a higher mean rank than Onboarding & How-To; adjusted p-value = 0
+Bugs & Errors vs Data Sync: Bugs & Errors has a higher mean rank than Data Sync; adjusted p-value = 0
+Billing vs Data Sync: Data Sync has a higher mean rank than Billing; adjusted p-value = 0
+Billing vs Performance: Performance has a higher mean rank than Billing; adjusted p-value = 0
+Billing vs Onboarding & How-To: Billing has a higher mean rank than Onboarding & How-To; adjusted p-value = 0
+Billing vs Security: Security has a higher mean rank than Billing; adjusted p-value = 0
+Billing vs Refunds: Refunds has a higher mean rank than Billing; adjusted p-value = 0
+Bugs & Errors vs Integrations & API: Bugs & Errors has a higher mean rank than Integrations & API; adjusted p-value = 0
+Integrations & API vs Performance: Performance has a higher mean rank than Integrations & API; adjusted p-value = 0
+Data Sync vs Security: Security has a higher mean rank than Data Sync; adjusted p-value = 0
+Data Sync vs Subscription: Data Sync has a higher mean rank than Subscription; adjusted p-value = 0
+Data Sync vs Refunds: Refunds has a higher mean rank than Data Sync; adjusted p-value = 0
+Data Sync vs Onboarding & How-To: Data Sync has a higher mean rank than Onboarding & How-To; adjusted p-value = 0
+Data Sync vs Integrations & API: Data Sync has a higher mean rank than Integrations & API; adjusted p-value = 0
+Bugs & Errors vs Subscription: Bugs & Errors has a higher mean rank than Subscription; adjusted p-value = 0
+Refunds vs Subscription: Refunds has a higher mean rank than Subscription; adjusted p-value = 0
+Security vs Subscription: Security has a higher mean rank than Subscription; adjusted p-value = 0
+Performance vs Subscription: Performance has a higher mean rank than Subscription; adjusted p-value = 0
+Integrations & API vs Security: Security has a higher mean rank than Integrations & API; adjusted p-value = 0
+Onboarding & How-To vs Security: Security has a higher mean rank than Onboarding & How-To; adjusted p-value = 0
+Performance vs Security: Security has a higher mean rank than Performance; adjusted p-value = 0
+Performance vs Refunds: Refunds has a higher mean rank than Performance; adjusted p-value = 0
+Integrations & API vs Onboarding & How-To: Integrations & API has a higher mean rank than Onboarding & How-To; adjusted p-value = 0
+Onboarding & How-To vs Performance: Performance has a higher mean rank than Onboarding & How-To; adjusted p-value = 0
+Onboarding & How-To vs Refunds: Refunds has a higher mean rank than Onboarding & How-To; adjusted p-value = 0
+Integrations & API vs Refunds: Refunds has a higher mean rank than Integrations & API; adjusted p-value = 0
+Onboarding & How-To vs Subscription: Subscription has a higher mean rank than Onboarding & How-To; adjusted p-value = 0
+Authentication & Access vs Subscription: Subscription has a higher mean rank than Authentication & Access; adjusted p-value = 1.8548741e-293
+Bugs & Errors vs Security: Security has a higher mean rank than Bugs & Errors; adjusted p-value = 5.1322715e-280
+Authentication & Access vs Integrations & API: Integrations & API has a higher mean rank than Authentication & Access; adjusted p-value = 7.3962977e-236
+Authentication & Access vs Billing: Billing has a higher mean rank than Authentication & Access; adjusted p-value = 1.5833924e-222
+Bugs & Errors vs Refunds: Refunds has a higher mean rank than Bugs & Errors; adjusted p-value = 1.7534582e-132
+Data Sync vs Performance: Performance has a higher mean rank than Data Sync; adjusted p-value = 6.3856114e-130
+Account Management vs Authentication & Access: Authentication & Access has a higher mean rank than Account Management; adjusted p-value = 2.3439674e-57
+Refunds vs Security: Security has a higher mean rank than Refunds; adjusted p-value = 1.0296849e-25
+Billing vs Subscription: Subscription has a higher mean rank than Billing; adjusted p-value = 4.7074702e-06
+Integrations & API vs Subscription: Subscription has a higher mean rank than Integrations & API; adjusted p-value = 0.0029138
+
+
+==========================================================================================
+POST-HOC TEST 2: SATISFACTION BY PRIORITY
+==========================================================================================
+
+GROUP-LEVEL STATISTICS
+------------------------------------------------------------------------------------------
+priority  count  mean_value  median_value    mean_rank
+    High 356112     3.43582       4.00000 600270.89649
+     Low 377099     3.98394       4.00000 798809.03700
+  Medium 450090     3.68903       4.00000 688985.03488
+  Urgent 162755     3.11463       3.00000 496666.87789
+
+PAIRWISE DUNN TEST RESULTS
+------------------------------------------------------------------------------------------
+Group A Group B    N A    N B    Mean A    Mean B  Median A  Median B  Mean Rank A  Mean Rank B  Z Statistic  Raw P Value  Holm Adjusted P Value  Significant
+   High     Low 356112 377099 3.4358151 3.9839432         4         4     600270.9    798809.04   -228.40572            0                      0         True
+   High  Medium 356112 450090 3.4358151 3.6890266         4         4     600270.9    688985.03   -106.33357            0                      0         True
+   High  Urgent 356112 162755 3.4358151 3.1146263         4         3     600270.9    496666.88    93.081971            0                      0         True
+    Low  Medium 377099 450090 3.9839432 3.6890266         4         4    798809.04    688985.03    133.72998            0                      0         True
+    Low  Urgent 377099 162755 3.9839432 3.1146263         4         3    798809.04    496666.88    273.85744            0                      0         True
+ Medium  Urgent 450090 162755 3.6890266 3.1146263         4         3    688985.03    496666.88    178.73859            0                      0         True
+
+SIGNIFICANT PAIRWISE DIFFERENCES
+------------------------------------------------------------------------------------------
+High vs Low: Low has a higher mean rank than High; adjusted p-value = 0
+High vs Medium: Medium has a higher mean rank than High; adjusted p-value = 0
+High vs Urgent: High has a higher mean rank than Urgent; adjusted p-value = 0
+Low vs Medium: Low has a higher mean rank than Medium; adjusted p-value = 0
+Low vs Urgent: Low has a higher mean rank than Urgent; adjusted p-value = 0
+Medium vs Urgent: Medium has a higher mean rank than Urgent; adjusted p-value = 0
+
+
+==========================================================================================
+POST-HOC TEST 3: COMPLEXITY BY ASSIGNED TEAM
+==========================================================================================
+
+GROUP-LEVEL STATISTICS
+------------------------------------------------------------------------------------------
+ assigned_team  count  mean_value  median_value     mean_rank
+  AI Assistant 715653     3.29789       3.00000  499905.20570
+       Billing 131321     6.11558       6.00000  990660.58909
+   Engineering 141538     7.37225       7.00000 1207473.65715
+      Security  83087     6.88199       7.00000 1113623.49071
+Tier 1 Support 203362     4.69476       5.00000  742029.73843
+Tier 2 Support 225039     6.08750       6.00000  990121.07892
+
+PAIRWISE DUNN TEST RESULTS
+------------------------------------------------------------------------------------------
+       Group A        Group B    N A    N B    Mean A    Mean B  Median A  Median B  Mean Rank A  Mean Rank B  Z Statistic  Raw P Value  Holm Adjusted P Value  Significant
+  AI Assistant        Billing 715653 131321 3.2978944 6.1155794         3         6    499905.21    990660.59   -380.10158            0                      0         True
+  AI Assistant    Engineering 715653 141538 3.2978944 7.3722463         3         7    499905.21    1207473.7   -565.54705            0                      0         True
+  AI Assistant       Security 715653  83087 3.2978944 6.8819912         3         7    499905.21    1113623.5   -389.34575            0                      0         True
+  AI Assistant Tier 1 Support 715653 203362 3.2978944 4.6947561         3         5    499905.21    742029.74   -224.03453            0                      0         True
+  AI Assistant Tier 2 Support 715653 225039 3.2978944 6.0874959         3         6    499905.21    990121.08   -471.62313            0                      0         True
+       Billing    Engineering 131321 141538 6.1155794 7.3722463         6         7    990660.59    1207473.7   -131.57435            0                      0         True
+       Billing       Security 131321  83087 6.1155794 6.8819912         6         7    990660.59    1113623.5   -64.496856            0                      0         True
+       Billing Tier 1 Support 131321 203362 6.1155794 4.6947561         6         5    990660.59    742029.74    163.30199            0                      0         True
+   Engineering       Security 141538  83087 7.3722463 6.8819912         7         7    1207473.7    1113623.5    49.929863            0                      0         True
+   Engineering Tier 1 Support 141538 203362 7.3722463 4.6947561         7         5    1207473.7    742029.74    312.63925            0                      0         True
+   Engineering Tier 2 Support 141538 225039 7.3722463 6.0874959         7         6    1207473.7    990121.08    148.97003            0                      0         True
+      Security Tier 1 Support  83087 203362 6.8819912 4.6947561         7         5    1113623.5    742029.74    209.84445            0                      0         True
+Tier 1 Support Tier 2 Support 203362 225039 4.6947561 6.0874959         5         6    742029.74    990121.08   -188.53912            0                      0         True
+      Security Tier 2 Support  83087 225039 6.8819912 6.0874959         7         6    1113623.5    990121.08    70.738852            0                      0         True
+       Billing Tier 2 Support 131321 225039 6.1155794 6.0874959         6         6    990660.59    990121.08   0.36124551   0.71791593             0.71791593        False
+
+SIGNIFICANT PAIRWISE DIFFERENCES
+------------------------------------------------------------------------------------------
+AI Assistant vs Billing: Billing has a higher mean rank than AI Assistant; adjusted p-value = 0
+AI Assistant vs Engineering: Engineering has a higher mean rank than AI Assistant; adjusted p-value = 0
+AI Assistant vs Security: Security has a higher mean rank than AI Assistant; adjusted p-value = 0
+AI Assistant vs Tier 1 Support: Tier 1 Support has a higher mean rank than AI Assistant; adjusted p-value = 0
+AI Assistant vs Tier 2 Support: Tier 2 Support has a higher mean rank than AI Assistant; adjusted p-value = 0
+Billing vs Engineering: Engineering has a higher mean rank than Billing; adjusted p-value = 0
+Billing vs Security: Security has a higher mean rank than Billing; adjusted p-value = 0
+Billing vs Tier 1 Support: Billing has a higher mean rank than Tier 1 Support; adjusted p-value = 0
+Engineering vs Security: Engineering has a higher mean rank than Security; adjusted p-value = 0
+Engineering vs Tier 1 Support: Engineering has a higher mean rank than Tier 1 Support; adjusted p-value = 0
+Engineering vs Tier 2 Support: Engineering has a higher mean rank than Tier 2 Support; adjusted p-value = 0
+Security vs Tier 1 Support: Security has a higher mean rank than Tier 1 Support; adjusted p-value = 0
+Tier 1 Support vs Tier 2 Support: Tier 2 Support has a higher mean rank than Tier 1 Support; adjusted p-value = 0
+Security vs Tier 2 Support: Security has a higher mean rank than Tier 2 Support; adjusted p-value = 0
+
+
+
+INTERPRETATION AND LIMITATIONS
+------------------------------------------
+1. Dunn's test identifies pairwise distributional differences.
+2. Holm correction is applied separately within each test family.
+3. Statistical significance does not establish causation.
+4. Mean ranks describe relative positions in the pooled data.
+5. Missing values were excluded.
+6. Negative resolution times were excluded.
+7. The dataset is synthetic.
+8. Repeated tickets from the same customers may violate independence.
+9. Results should be treated as exploratory evidence.

@@ -1,0 +1,72 @@
+METRIC DISTRIBUTIONS
+       resolution_time_hours  resolution_wallclock_hours  timestamp_resolution_hours  paused_hours  sla_target_hours  sla_breach_margin  wallclock_minus_resolution  wallclock_minus_timestamp  timestamp_minus_resolution  timestamp_minus_paused  resolution_minus_target  wallclock_minus_target  timestamp_minus_target
+count            1347255.000                 1347255.000                 1347255.000   1500000.000       1500000.000        1347255.000                 1347255.000                1347255.000                 1347255.000             1347255.000              1347255.000             1347255.000             1347255.000
+mean                  12.794                     105.561                      91.386        21.031            64.538             54.086                      92.768                     14.175                      78.593                  69.133                  -51.733                  41.034                  26.859
+std                   56.195                     228.388                     152.673       150.232            41.932             46.866                     211.448                    168.447                     150.028                 214.641                   70.381                 233.432                 160.113
+min                 -192.000                       0.050                      -5.000         0.000             4.000           -188.000                    -119.720                   -976.370                   -6395.397               -2876.973                 -312.000                -119.950                -125.000
+25%                    0.710                       7.770                       7.517         0.000            24.000             17.740                       5.600                     -0.003                       5.217                   3.867                  -96.580                 -67.170                 -67.517
+50%                    1.820                      29.050                      28.200         0.000            72.000             62.890                      23.450                      0.000                      22.437                  17.033                  -62.070                 -11.650                 -12.567
+75%                   10.020                     102.230                      98.417         5.640           120.000             99.215                      88.610                      0.003                      84.567                  76.683                  -17.070                  54.920                  51.333
+max                 7160.780                   10025.090                    1869.633      2879.960           120.000            119.950                    3691.480                   9259.707                    1688.297                1525.100                 7088.780                9953.090                1797.633
+
+
+SLA BREACH FLAG DISTRIBUTION
+sla_breached
+No     1359877
+Yes     140123
+
+
+SLA FLAG VS POSSIBLE MARGIN RELATIONSHIPS
+
+sla_breach_margin by sla_breached:
+                count    mean  median    min     max
+sla_breached                                        
+No            1207719  62.311   68.59    0.0  119.95
+Yes            139536 -17.099   -8.00 -188.0  119.94
+
+resolution_minus_target by sla_breached:
+                count    mean  median    min      max
+sla_breached                                         
+No            1207719 -60.570   -68.4 -228.0  4166.08
+Yes            139536  24.752     8.0 -312.0  7088.78
+
+wallclock_minus_target by sla_breached:
+                count     mean  median     min      max
+sla_breached                                           
+No            1207719   19.487  -20.50 -119.95  5880.51
+Yes            139536  227.531  162.69 -119.95  9953.09
+
+timestamp_minus_target by sla_breached:
+                count     mean   median    min       max
+sla_breached                                            
+No            1207719    6.081  -21.067 -125.0  1585.233
+Yes            139536  206.705  159.533 -125.0  1797.633
+
+
+SAMPLE SLA RECORDS
+ ticket_id  resolution_time_hours  resolution_wallclock_hours  timestamp_resolution_hours  paused_hours  sla_target_hours  sla_breach_margin sla_breached
+    610741                  28.96                      132.65                  132.650000          7.33               120              91.04           No
+    233173                   0.22                       67.93                   67.933333         62.33                24              23.78           No
+   1149768                   2.34                        4.12                    4.116667          0.00                72              69.66           No
+    446242                   9.87                       56.92                   56.916667          0.00                72              62.13           No
+     31955                  38.26                      166.25                  166.250000          0.00               120              81.74           No
+   1246057                   0.15                       10.23                   10.233333          0.00                72              71.85           No
+    858263                   5.89                       36.12                   36.116667         14.23                72              66.11           No
+    935815                   3.55                        3.53                    3.533333          0.00                24              20.45           No
+    151068                  80.00                      335.98                  335.983333          0.00                72              -8.00          Yes
+   1309963                  32.24                      144.85                  144.850000          0.00                 4             -28.24          Yes
+    520556                  10.07                       33.18                   33.183333          0.00                24              13.93           No
+   1142456                   1.50                        6.67                    6.666667          0.00                24              22.50           No
+    683415                  55.52                      217.93                  217.933333          5.11                24             -31.52          Yes
+   1416059                    NaN                         NaN                         NaN         33.36                72                NaN           No
+    632968                   1.50                       51.58                   51.583333          0.00               120             118.50           No
+    958840                   1.50                       12.98                   12.983333          5.74                24              22.50           No
+    452061                   1.66                        1.65                    1.650000          0.00                24              22.34           No
+    200763                  14.43                       37.45                   37.450000          0.00                 4             -10.43          Yes
+    678537                   0.12                        0.10                    0.100000          0.00                 4               3.88           No
+      9617                  26.82                      137.47                  137.466667          0.00                24              -2.82          Yes
+    255314                   2.03                       38.98                   38.983333         32.93                24              21.97           No
+    439512                  80.00                      293.80                  293.800000         17.61                72              -8.00          Yes
+   1384883                   1.58                      910.58                  910.583333          8.93                 4               2.42           No
+   1427834                    NaN                         NaN                         NaN          5.12                24                NaN           No
+   1248525                  12.28                      179.93                  179.933333        151.66                 4              -8.28          Yes

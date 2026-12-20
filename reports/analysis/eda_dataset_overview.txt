@@ -1,0 +1,370 @@
+======================================================================
+CUSTOMER SUPPORT DATASET - EDA OVERVIEW
+======================================================================
+
+1. DATASET DIMENSIONS
+----------------------------------------------------------------------
+Total rows: 1,500,000
+Total columns: 52
+
+2. DATA TYPES
+----------------------------------------------------------------------
+ticket_id                                                 int64
+created_at                                  datetime64[ns, UTC]
+issue_description                                        object
+category                                                 object
+issue_type_id                                            object
+product                                                  object
+channel                                                  object
+region                                                   object
+language                                                 object
+customer_name                                            object
+customer_email                                           object
+customer_age                                              int64
+customer_gender                                          object
+subscription_type                                        object
+customer_tenure_months                                    int64
+previous_tickets                                          int64
+customer_segment                                         object
+priority                                                 object
+issue_complexity_score                                    int64
+assigned_team                                            object
+assigned_to                                              object
+status                                                   object
+auto_resolved                                            object
+escalated_to_human                                       object
+escalation_reason                                        object
+reopen_count                                              int64
+first_response_time_hours                               float64
+resolution_time_hours                                   float64
+paused_hours                                            float64
+resolution_wallclock_hours                              float64
+first_resolved_at                           datetime64[ns, UTC]
+resolved_at                                 datetime64[ns, UTC]
+closed_at                                   datetime64[ns, UTC]
+resolved_by                                              object
+resolution_notes                                         object
+sla_target_hours                                          int64
+sla_breached                                             object
+sla_breach_margin                                       float64
+customer_satisfaction_score                             float64
+created_at_invalid_flag                                    bool
+first_resolved_at_invalid_flag                             bool
+resolved_at_invalid_flag                                   bool
+closed_at_invalid_flag                                     bool
+resolution_time_hours_negative_flag                        bool
+resolution_wallclock_hours_negative_flag                   bool
+first_response_time_hours_negative_flag                    bool
+paused_hours_negative_flag                                 bool
+resolved_before_created_flag                               bool
+closed_before_created_flag                                 bool
+first_resolved_before_created_flag                         bool
+csat_missing_flag                                          bool
+resolution_information_missing_flag                        bool
+
+3. MISSING VALUE ANALYSIS
+----------------------------------------------------------------------
+                             Missing_Count  Missing_Percentage
+escalation_reason                  1089215               72.61
+customer_satisfaction_score         153944               10.26
+escalated_to_human                  152745               10.18
+auto_resolved                       152745               10.18
+resolution_time_hours               152745               10.18
+resolution_wallclock_hours          152745               10.18
+resolved_at                         152745               10.18
+first_resolved_at                   152745               10.18
+sla_breach_margin                   152745               10.18
+resolved_by                         152745               10.18
+closed_at                           102744                6.85
+resolution_notes                     96402                6.43
+
+4. DUPLICATE ANALYSIS
+----------------------------------------------------------------------
+Fully duplicated rows: 0
+Duplicate ticket IDs: 0
+
+5. NUMERICAL SUMMARY
+----------------------------------------------------------------------
+                                 count      mean       std     min       25%       50%        75%        max
+ticket_id                   1500000.00 750000.50 433012.85    1.00 375000.75 750000.50 1125000.25 1500000.00
+customer_age                1500000.00     46.00     16.45   18.00     32.00     46.00      60.00      74.00
+customer_tenure_months      1500000.00     35.48     20.78    0.00     17.00     35.00      53.00      71.00
+previous_tickets            1500000.00      3.00      1.73    0.00      2.00      3.00       4.00      15.00
+issue_complexity_score      1500000.00      4.74      2.49    1.00      3.00      5.00       7.00      10.00
+reopen_count                1500000.00      0.31      1.00    0.00      0.00      0.00       0.00       8.00
+first_response_time_hours   1500000.00      2.98      6.77    0.02      0.19      0.45       2.32     150.45
+resolution_time_hours       1347255.00     12.79     56.20 -192.00      0.71      1.82      10.02    7160.78
+paused_hours                1500000.00     21.03    150.23    0.00      0.00      0.00       5.64    2879.96
+resolution_wallclock_hours  1347255.00    105.56    228.39    0.05      7.77     29.05     102.23   10025.09
+sla_target_hours            1500000.00     64.54     41.93    4.00     24.00     72.00     120.00     120.00
+sla_breach_margin           1347255.00     54.09     46.87 -188.00     17.74     62.89      99.22     119.95
+customer_satisfaction_score 1346056.00      3.64      1.03    1.00      3.00      4.00       4.00       5.00
+
+6. CATEGORICAL SUMMARY
+----------------------------------------------------------------------
+
+Column: issue_description
+Unique values: 277,373
+Top 10 values:
+issue_description
+How do I turn off auto-renewal?                        10286
+Where is my data physically stored?                      341
+My account is locked after too many login attempts.      334
+How do I export my data to CSV?                          331
+I need to add my VAT/Tax ID to my billing profile.       329
+A link in the app leads to a 404 page.                   324
+How can I see the sync status of my account?             322
+How do I configure notifications?                        320
+How do I update my profile information?                  318
+How do I invite team members?                            317
+
+Column: category
+Unique values: 11
+Top 10 values:
+category
+Account Management         144841
+Data Sync                  143332
+Onboarding & How-To        143063
+Subscription               143011
+Billing                    143000
+Authentication & Access    136987
+Integrations & API         132859
+Security                   132216
+Bugs & Errors              129380
+Performance                128921
+
+Column: issue_type_id
+Unique values: 100
+Top 10 values:
+issue_type_id
+data_sync_status_check                25518
+subscription_auto_renew_off           24884
+subscription_unexpected_renewal       23022
+authentication_account_locked         22761
+data_partial_sync                     22234
+data_data_corruption                  21068
+onboarding_setup_notifications        20894
+bugs_feature_not_working              20888
+performance_perf_baseline_question    20103
+account_data_residency                19890
+
+Column: product
+Unique values: 6
+Top 10 values:
+product
+Desktop Client     250867
+API Platform       250723
+Web Portal         250259
+Payment Gateway    249725
+Analytics Suite    249561
+Mobile App         248865
+
+Column: channel
+Unique values: 5
+Top 10 values:
+channel
+Email           509578
+Chat            450518
+Self-Service    225301
+Phone           209717
+Social Media    104886
+
+Column: region
+Unique values: 6
+Top 10 values:
+region
+North America    509011
+Europe           420929
+Asia             269873
+South America    150448
+Oceania           74973
+Africa            74766
+
+Column: language
+Unique values: 6
+Top 10 values:
+language
+English       250599
+German        250370
+French        250071
+Portuguese    249744
+Spanish       249732
+Mandarin      249484
+
+Column: customer_name
+Unique values: 400
+Top 10 values:
+customer_name
+Emma Kim          3983
+Carlos Lopez      3895
+Maria Wang        3895
+Chen Brown        3894
+Robert Khan       3893
+Olga Chen         3883
+Raj Khan          3883
+James Anderson    3883
+James Johnson     3879
+Chen Okafor       3877
+
+Column: customer_email
+Unique values: 1,055,202
+Top 10 values:
+customer_email
+david.anderson54@gmail.com    9
+james.patel41@proton.me       8
+nadia.garcia472@icloud.com    8
+yuki.haddad121@gmail.com      8
+grace.muller37@icloud.com     7
+raj.lopez657@gmail.com        7
+james.lopez941@outlook.com    7
+olga.miller654@outlook.com    7
+maria.brown650@proton.me      7
+nadia.haddad776@proton.me     7
+
+Column: customer_gender
+Unique values: 3
+Top 10 values:
+customer_gender
+Other     501450
+Female    499547
+Male      499003
+
+Column: subscription_type
+Unique values: 4
+Top 10 values:
+subscription_type
+Basic         480638
+Free          450058
+Premium       389879
+Enterprise    179425
+
+Column: customer_segment
+Unique values: 4
+Top 10 values:
+customer_segment
+Individual        376038
+Corporate         374995
+Small Business    374879
+Enterprise        374088
+
+Column: priority
+Unique values: 4
+Top 10 values:
+priority
+Medium    501607
+Low       420377
+High      396683
+Urgent    181333
+
+Column: assigned_team
+Unique values: 6
+Top 10 values:
+assigned_team
+AI Assistant      715653
+Tier 2 Support    225039
+Tier 1 Support    203362
+Engineering       141538
+Billing           131321
+Security           83087
+
+Column: assigned_to
+Unique values: 33
+Top 10 values:
+assigned_to
+AI Assistant    715653
+BIL-Aiko I.      33029
+BIL-Cora T.      32947
+BIL-Deva S.      32744
+BIL-Bruno M.     32601
+ENG-Wendy X.     28462
+ENG-Yara Q.      28436
+T2-Marco B.      28314
+T2-Nadia H.      28263
+ENG-Uma Z.       28243
+
+Column: status
+Unique values: 7
+Top 10 values:
+status
+Closed       1340913
+Open           68935
+Cancelled      56343
+Pending        16002
+On-Hold        10711
+Resolved        6342
+New              754
+
+Column: auto_resolved
+Unique values: 2
+Top 10 values:
+auto_resolved
+No      704545
+Yes     642710
+None    152745
+
+Column: escalated_to_human
+Unique values: 2
+Top 10 values:
+escalated_to_human
+No      936470
+Yes     410785
+None    152745
+
+Column: escalation_reason
+Unique values: 3
+Top 10 values:
+escalation_reason
+None                                     1089215
+Requires specialist / policy decision     286244
+LLM confidence below threshold            123949
+Customer requested human agent               592
+
+Column: resolved_by
+Unique values: 33
+Top 10 values:
+resolved_by
+AI Assistant     642710
+None             152745
+BIL-Cora T.       29629
+BIL-Aiko I.       29514
+BIL-Deva S.       29495
+BIL-Bruno M.      29263
+ENG-Uma Z.        25747
+ENG-Viktor Y.     25683
+ENG-Wendy X.      25430
+ENG-Zane U.       25405
+
+Column: resolution_notes
+Unique values: 10
+Top 10 values:
+resolution_notes
+Reproduced the problem, escalated to L2, and confirmed resolution.                               194490
+Investigated the issue, applied a fix, and verified with the customer.                           194330
+Walked the customer through troubleshooting; issue resolved after config change.                 194254
+Sent the requested information and confirmed the customer's issue was resolved.                  147842
+Provided the relevant setting/steps; customer confirmed it worked.                               147794
+Resolved automatically: guided the customer to the self-service option and confirmed success.    146880
+Reviewed the case with the specialist team and processed the required action.                    107537
+Coordinated with billing/security team; resolution completed and customer notified.              107138
+Manual review completed by a human agent; outcome communicated to the customer.                  106990
+None                                                                                              96402
+
+Column: sla_breached
+Unique values: 2
+Top 10 values:
+sla_breached
+No     1359877
+Yes     140123
+
+7. DATASET MEMORY USAGE
+----------------------------------------------------------------------
+Memory usage: 2232.20 MB
+
+8. DATASET TIME RANGE
+----------------------------------------------------------------------
+Earliest ticket: 2022-01-01 00:04:00+00:00
+Latest ticket: 2024-12-30 23:58:00+00:00
+
+======================================================================
+END OF INITIAL EDA REPORT
+======================================================================
