@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="docs/images/project-banner.png"
+       alt="Customer Support Intelligence & Analytics"
+       width="100%">
+</p>
+
 # Customer Support Intelligence & Operations Optimization Platform
 
 An end-to-end Data Analytics and Business Intelligence project focused on customer support operations, ticket management, service quality, SLA performance, customer satisfaction, escalation and automation analytics.
